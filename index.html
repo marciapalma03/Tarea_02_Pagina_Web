@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta author content="Marcia Alejandra Palma Valle">
+    <meta description content="Programacion Web">
+    <meta keywords content="Pagina Web con Bootstrap y CSS">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Pagina</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Mi Programa de Clase 2025</h1>
+            <nav>
+                <ul>
+                    <li><a href="#somos">Quienes Somos</a></li>
+                    <li><a href="#nuestras">Nuestras Programaciones</a></li>
+                    <li><a href="#contactanos">Contactanos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/logo.png" class="d-block w-100" alt="Logo UTH">
+            </div>
+
+            <div class="carousel-item">
+                <img src="images/programacion.png" class="d-block w-100" alt="Programacion">
+            </div>
+
+            <div class="carousel-item">
+                <img src="images/campus.png" class="d-block w-100" alt="Campus UTH">
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <section id="somos">
+        <div class="container">
+            <div class="img-container" role="img" aria-label="Programacion Web"></div>
+            <div class="texto">
+                <h2>Programacion en UTH</h2>
+                <p>
+                    En la Universidad Tecnologica de Honduras (UTH), la programacion no es solo una asignatura: es una puerta al 
+                    futuro. Nuestra institucion se compromete a formar profesionales capaces de crear soluciones digitales que 
+                    impacten positivamente en la sociedad. Con un enfoque practico y actualizado, nuestros estudiantes adquieren 
+                    habilidades en diversos lenguajes de programacion, desarrollo web, aplicaciones moviles y mas. En UTH, fomentamos 
+                    un ambiente de aprendizaje colaborativo donde la creatividad y la innovacion son el motor que impulsa a nuestros 
+                    alumnos a alcanzar su maximo potencial. Ven y descubre como la programacion en UTH puede transformar tu vida y 
+                    abrirte las puertas a un mundo lleno de oportunidades tecnologicas.
+                </p>
+                <p>
+                    La programacion es uno de los pilares de nuestra formacion tecnologica. A traves de ella, nuestros estudiantes 
+                    desarrollan habilidades para resolver problemas reales, diseñar aplicaciones web, moviles y de escritorio, 
+                    trabajar con bases de datos y desarrollar pensamiento logico y creativo. Creemos en el poder de la tecnologia 
+                    para cambiar vidas. En UTH, la programacion se enseña con pasion, vision y proposito. Formamos programadores que 
+                    no solo escriben codigo, sino que construyen el futuro.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="nuestras">
+        <div class="container">
+            <h2>Nuestras Programaciones</h2>
+            <div class="programaciones">
+                <div class="carta">
+                    <h3>Pogramcion Estructurada</h3>
+                    <p>
+                        La programacion estructurada es la base de muchos lenguajes modernos. Se enfoca en dividir el codigo en bloques 
+                        logicos como funciones, ciclos y condicionales, facilitando la lectura y mantenimiento del software.
+                    </p>
+                </div>
+
+                <div class="carta">
+                    <h3>Programacion Orientada a Objetos</h3>
+                    <p>
+                        La POO permite modelar el mundo real mediante clases y objetos. Los estudiantes aprenden a encapsular datos, 
+                        reutilizar codigo y construir sistemas escalables.
+                    </p>
+                </div>
+
+                <div class="carta">
+                    <h3>Programacion Web</h3>
+                    <p>
+                        La programacion web combina diseño y logica para crear sitios y aplicaciones interactivas. Los estudiantes trabajan con 
+                        tecnologias como HTML, CSS, JavaScript y PHP, ademas de frameworks como Bootstrap y Laravel.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contactanos">
+        <div class="container">
+            <div class="row">
+                <h2>Contactanos</h2>
+            </div>
+
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="mb-3">
+                        <label for="exampleFormControlInput1" class="form-label">Correo Electronico</label>
+                        <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label for="exampleFormControlTextarea1" class="form-label">Mensaje</label>
+                        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <button type="button">Enviar Mensaje</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>&copy; Desarrollado Por Marcia Alejandra Palma Valle</footer>
+
+    <script src="bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
